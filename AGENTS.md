@@ -1,4 +1,4 @@
-# AGENTS.md — Testing Rules for AI Coding Agents
+# Testing Rules
 
 Rules for any agent (Claude Code, Codex, Cursor) writing or modifying tests in this repo.
 Drop this file at the project root. Agents read it automatically.
